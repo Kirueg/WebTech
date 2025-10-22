@@ -1,0 +1,80 @@
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="/static/ask.css" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet" />
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>AskPupkin</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <a href="/public/index.html"><h1>AskPupkin</h1></a>
+            </div>
+            <div class="search">
+                <input type="text" name="search" placeholder="Search" />
+                <button type="submit">Ask!</button>
+            </div>
+            <div class="profile">
+                <a href="/public/login.html">log in</a>
+                <a href="/public/signup.html">register</a>
+            </div>
+        </header>
+        <main>
+            <div class="main-container">
+                <div class="Word">
+                    <h1>New Question</h1>
+                </div>
+                <div class="form">
+                    <form action="" class="questionForm">
+                        <div>
+                            <span>Title</span>
+                            <input type="text" name="title" placeholder="Title" />
+                        </div>
+                        <div>
+                            <span>Text</span>
+                            <textarea name="question" id="question" placeholder="Question"></textarea>
+                        </div>
+                        <div>
+                            <span>Tags</span>
+                            <input type="text" name="tags" placeholder="Tags" />
+                        </div>
+                        <button type="submit" class="ask-button">Ask!</button>
+                    </form>
+                </div>
+            </div>
+            <aside>
+                <div class="tags-container">
+                    <h2>Popular Tags</h2>
+                    <div class="tags">
+                        <a href="#">perl</a>
+                        <a href="#" class="text-red">python</a>
+                        <a href="#">Technopark</a>
+                        <a href="#" class="text-red">MySQL</a>
+                        <a href="#" class="text-green">django</a>
+                        <a href="#">Mail.Ru</a>
+                        <a href="#">Pudge</a>
+                        <a href="#" class="text-yellow">Said</a>
+                    </div>
+                </div>
+                <div class="ref-container">
+                    <h2>Best members</h2>
+                    <div class="ref">
+                        <a href="#">Pudge</a>
+                        <a href="#">Mr. Freeman</a>
+                        <a href="#">Dr. House</a>
+                        <a href="/public/bender.html">Bender</a>
+                        <a href="#">Queen Victoria</a>
+                    </div>
+                </div>
+            </aside>
+        </main>
+        <footer>
+            <div></div>
+        </footer>
+    </body>
+</html>

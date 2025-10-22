@@ -1,0 +1,94 @@
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="/static/settings.css" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet" />
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>AskPupkin</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <a href="/public/index.html"><h1>AskPupkin</h1></a>
+            </div>
+            <div class="search">
+                <input type="text" name="search" placeholder="Search" />
+            </div>
+            <div class="profile">
+                <img src="/static/i.webp" alt="avater" />
+                <div class="settings">
+                    <span>Dr. Pepper</span>
+                    <div class="settings-form">
+                        <a href="#">settings</a>
+                        <a href="#">log out</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="main-container">
+                <div class="Word">
+                    <h1>Settings: Dr. Pepper</h1>
+                </div>
+
+                <div class="form">
+                    <form action="" class="profile-form">
+                        <div>
+                            <span>Login</span>
+                            <input type="text" name="login" placeholder="Login" />
+                        </div>
+                        <div>
+                            <span>Email</span>
+                            <input type="text" name="email" placeholder="Email" />
+                        </div>
+                        <div>
+                            <span>NickName</span>
+                            <input type="text" name="NickName" placeholder="NickName" />
+                        </div>
+                        <div>
+                            <span>Upload avatar</span>
+                            <img src="/static/i.webp" alt="avater" />
+                        </div>
+                        <div class="avatar">
+                            <input type="file" name="choosefile" />
+                            <button type="submit" name="choose" class="chooseButton">choose</button>
+                        </div>
+                        <button type="submit" name="save" class="saveButton">Save</button>
+                    </form>
+                </div>
+            </div>
+            <aside>
+                <div class="tags-container">
+                    <h2>Popular Tags</h2>
+                    <div class="tags">
+                        <a href="#">perl</a>
+                        <a href="#" class="text-red">python</a>
+                        <a href="#">Technopark</a>
+                        <a href="#" class="text-red">MySQL</a>
+                        <a href="#" class="text-green">django</a>
+                        <a href="#">Mail.Ru</a>
+                        <a href="#">Pudge</a>
+                        <a href="#" class="text-yellow">Said</a>
+                    </div>
+                </div>
+                <div class="ref-container">
+                    <h2>Best members</h2>
+                    <div class="ref">
+                        <a href="#">Mr. Freeman</a>
+                        <a href="#">Dr. House</a>
+                        <a href="/public/bender.html">Bender</a>
+                        <a href="#">Queen Victoria</a>
+                        <a href="#">Pudge</a>
+                    </div>
+                </div>
+            </aside>
+        </main>
+        <footer>
+            <div></div>
+        </footer>
+    </body>
+</html>
